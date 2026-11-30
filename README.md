@@ -7,36 +7,24 @@ Pages — todo push no branch `main` vira deploy em cerca de um minuto.
 Uma pasta por página, com `index.html` dentro, para que as URLs fiquem
 limpas (`/atuacao/contratos/` em vez de `/contratos.html`).
 
-## Como publicar um artigo novo
+## Blog
 
-Quatro edições, todas pequenas e todas manuais. Não há banco de dados,
-arquivo de índice nem script: o que está escrito no HTML é o que vai ao ar.
+Desde nov/2026 os artigos são publicados pela ClickHunt, em
+https://blog.azevedocarvalho.adv.br/ (CNAME na Cloudflare). O site não
+hospeda mais a lista de artigos: o item "Blog" do menu aponta para lá, e
+`/blog/`, `/artigos/` e `/conteudo/` redirecionam para o blog (ver
+`_redirects`). O primeiro artigo, `blog/recebi-uma-notificacao-do-crm/`,
+continua no site, no mesmo endereço.
 
-1. **Criar a página.** Duplique a pasta de um artigo existente, por
-   exemplo `blog/recebi-uma-notificacao-do-crm/`, renomeie com o
-   endereço novo e troque o conteúdo. No `<head>`, ajuste o `<title>`, a
-   meta `description` e o `<link rel="canonical">`, e também as metas
-   `og:title`, `og:description`, `og:url`, `article:published_time` e
-   `article:modified_time`. No bloco JSON-LD do fim da página, ajuste os
-   endereços (`@id`, `url`), o `name` e a `description` da página, a
-   trilha (`breadcrumb`) e, no `BlogPosting`, `headline`, `description`,
-   `datePublished`, `dateModified`, `articleSection` e o autor (`#pedro-paulo`
-   ou `#paulo-victor`). Troque a mensagem do WhatsApp para dizer de qual
-   artigo o contato veio. Dentro do texto, coloque ao menos um link para a
-   página de atuação relacionada. Ao final do texto,
-   assine com nome e inscrição na OAB — a seção 7 do documento de
-   construção exige.
+A cada artigo novo publicado na ClickHunt, uma edição aqui:
 
-2. **Listar em `/blog/`.** Em `blog/index.html`, acrescente um
-   `<li>` no topo da `<ul class="areas">`, no mesmo formato do que já
-   está lá: data, categoria, título e a primeira linha do texto.
+1. **Atualizar a faixa da home.** Em `index.html`, na seção "Artigos
+   recentes", acrescente o novo no topo da `<ul class="artigos-lista">`,
+   com o link completo do artigo no blog, o título e uma linha de resumo.
+   Se já houver três, remova o mais antigo: a faixa mostra três. Atualize o
+   `<lastmod>` da home no `sitemap.xml`.
 
-3. **Atualizar a faixa da home.** Em `index.html`, na seção "Artigos
-   recentes", acrescente o novo no topo da `<ul class="artigos-lista">`.
-   Se já houver três, remova o mais antigo — a faixa mostra três.
-
-4. **Somar ao `sitemap.xml`.** Um bloco `<url>` com o endereço e a data.
-   Atualize também o `<lastmod>` de `/blog/` e da home, que mudaram.
+O sitemap do site não lista os artigos do blog: o blog tem o próprio.
 
 Qualquer outra página que tiver o conteúdo alterado deve ter o `<lastmod>`
 atualizado no `sitemap.xml` com a data da alteração.

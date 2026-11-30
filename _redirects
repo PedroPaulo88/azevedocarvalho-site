@@ -1,10 +1,15 @@
-# Cloudflare Pages: a aba "Conteúdo" passou a se chamar "Artigos" (out/2026)
-# e depois "Blog" (nov/2026). Endereços antigos seguem funcionando, com
-# redirecionamento permanente direto para o endereço atual.
-/conteudo    /blog/          301
-/conteudo/*  /blog/:splat    301
-/artigos     /blog/          301
-/artigos/*   /blog/:splat    301
+# O blog passou a ser publicado pela ClickHunt em blog.azevedocarvalho.adv.br
+# (nov/2026). A antiga lista de artigos do site redireciona para lá. O artigo
+# que já existia continua no site, em /blog/recebi-uma-notificacao-do-crm/.
+# Nomes anteriores da aba: "Conteúdo" (até out/2026) e "Artigos" (até nov/2026).
+/blog         https://blog.azevedocarvalho.adv.br/    301
+/blog/        https://blog.azevedocarvalho.adv.br/    301
+/artigos      https://blog.azevedocarvalho.adv.br/    301
+/artigos/     https://blog.azevedocarvalho.adv.br/    301
+/artigos/*    /blog/:splat                            301
+/conteudo     https://blog.azevedocarvalho.adv.br/    301
+/conteudo/    https://blog.azevedocarvalho.adv.br/    301
+/conteudo/*   /blog/:splat                            301
 
 # Documento interno, nao faz parte do site publicado.
 /README.md   /   301
