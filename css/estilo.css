@@ -118,7 +118,7 @@ p { margin: 0 0 1.1em; max-width: var(--linha); }
   padding: 0 32px;
 }
 
-.secao { padding: 112px 0; }
+.secao { padding: 88px 0; }
 
 .prosa { max-width: var(--linha); }
 .prosa h2 { margin: 56px 0 20px; }
@@ -424,7 +424,7 @@ p { margin: 0 0 1.1em; max-width: var(--linha); }
 
 .hero {
   overflow: hidden;
-  padding: 104px 0 96px;
+  padding: 104px 0 64px;
 }
 
 /* Duas colunas: o monograma nunca invade a coluna de texto. */
@@ -490,7 +490,7 @@ p { margin: 0 0 1.1em; max-width: var(--linha); }
 .escuro {
   background: var(--azul);
   color: var(--branco);
-  padding: 112px 0;
+  padding: 88px 0;
 }
 
 .escuro h2 { color: var(--branco); max-width: 860px; }
@@ -716,7 +716,7 @@ p { margin: 0 0 1.1em; max-width: var(--linha); }
 
   .area, .cabecalho__area { padding: 0 22px; }
 
-  .secao { padding: 76px 0; }
+  .secao { padding: 60px 0; }
 
   .marca img { width: 32px; }
   .marca__nome { font-size: 16px; letter-spacing: 0.16em; }
@@ -724,12 +724,12 @@ p { margin: 0 0 1.1em; max-width: var(--linha); }
   .nav, .cabecalho .botao { display: none; }
   .abrir-menu { display: block; }
 
-  .hero { padding: 64px 0 60px; }
+  .hero { padding: 64px 0 44px; }
   .hero__grade { display: block; }
   .hero__marca { display: none; }
   .hero p:not(.kicker) { font-size: 17px; }
 
-  .escuro { padding: 76px 0; }
+  .escuro { padding: 60px 0; }
 
   /* No celular a coluna é única: a marca d'água atrapalharia a leitura. */
   .escuro::after { display: none; }
