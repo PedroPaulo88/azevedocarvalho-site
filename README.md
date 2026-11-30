@@ -13,7 +13,7 @@ Quatro edições, todas pequenas e todas manuais. Não há banco de dados,
 arquivo de índice nem script: o que está escrito no HTML é o que vai ao ar.
 
 1. **Criar a página.** Duplique a pasta de um artigo existente, por
-   exemplo `artigos/recebi-uma-notificacao-do-crm/`, renomeie com o
+   exemplo `blog/recebi-uma-notificacao-do-crm/`, renomeie com o
    endereço novo e troque o conteúdo. No `<head>`, ajuste o `<title>`, a
    meta `description` e o `<link rel="canonical">`, e também as metas
    `og:title`, `og:description`, `og:url`, `article:published_time` e
@@ -27,7 +27,7 @@ arquivo de índice nem script: o que está escrito no HTML é o que vai ao ar.
    assine com nome e inscrição na OAB — a seção 7 do documento de
    construção exige.
 
-2. **Listar em `/artigos/`.** Em `artigos/index.html`, acrescente um
+2. **Listar em `/blog/`.** Em `blog/index.html`, acrescente um
    `<li>` no topo da `<ul class="areas">`, no mesmo formato do que já
    está lá: data, categoria, título e a primeira linha do texto.
 
@@ -36,7 +36,7 @@ arquivo de índice nem script: o que está escrito no HTML é o que vai ao ar.
    Se já houver três, remova o mais antigo — a faixa mostra três.
 
 4. **Somar ao `sitemap.xml`.** Um bloco `<url>` com o endereço e a data.
-   Atualize também o `<lastmod>` de `/artigos/` e da home, que mudaram.
+   Atualize também o `<lastmod>` de `/blog/` e da home, que mudaram.
 
 Qualquer outra página que tiver o conteúdo alterado deve ter o `<lastmod>`
 atualizado no `sitemap.xml` com a data da alteração.

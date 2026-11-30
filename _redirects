@@ -1,7 +1,10 @@
-# Cloudflare Pages: a aba "Conteúdo" passou a se chamar "Artigos" (out/2026).
-# Endereços antigos seguem funcionando, com redirecionamento permanente.
-/conteudo    /artigos/          301
-/conteudo/*  /artigos/:splat    301
+# Cloudflare Pages: a aba "Conteúdo" passou a se chamar "Artigos" (out/2026)
+# e depois "Blog" (nov/2026). Endereços antigos seguem funcionando, com
+# redirecionamento permanente direto para o endereço atual.
+/conteudo    /blog/          301
+/conteudo/*  /blog/:splat    301
+/artigos     /blog/          301
+/artigos/*   /blog/:splat    301
 
 # Documento interno, nao faz parte do site publicado.
 /README.md   /   301
